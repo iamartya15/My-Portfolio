@@ -1,5 +1,6 @@
 # My Portfolio
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 My personal portfolio website — a fast, modern single-page site showcasing my projects, skills and experience.
 
 ## Tech Stack
@@ -29,3 +30,7 @@ npm run dev     # start the development server
 ## About Me
 
 I'm **Amartya Kushwaha**, a final-year B.Tech CSE (AI & ML) student focused on cybersecurity, backend development and AI/ML. More projects and ways to reach me are on my [GitHub profile](https://github.com/iamartya15).
+
+## License
+
+See [LICENSE](LICENSE) for the license terms.
